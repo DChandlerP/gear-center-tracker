@@ -1,0 +1,17 @@
+gc_users.db
+gc_users.db-journal
+__pycache__/
+*.py[cod]
+*$py.class
+
+# GC Runtime data files
+gc_category_cache.json
+gc_device_log.jsonl
+gc_favorites.json
+gc_new_inventory.xlsx
+gc_state.json
+gc_stores_cache.json
+gc_invalid_stores.json
+gc_store_coords.json
+gc_last_scan.txt
+.DS_Store
